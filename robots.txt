@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Allow: /zh-tw/
+
+Sitemap: https://www.yava.pw/sitemap.xml
