@@ -1,0 +1,36 @@
+# WAWACM (娃娃团队 / 娃娃團隊)
+
+> Official open, nonprofit digital product collective providing free AI chat, anti-scam verification, cybersecurity response, cloud collaboration tools, and native Rust desktop software. WAWACM officially never charges any fees.
+
+## Languages
+- Simplified Chinese: https://www.yava.pw/
+- Traditional Chinese (Taiwan / HK / Macau): https://www.yava.pw/zh-tw/
+- English: https://www.yava.pw/en/
+
+## Core Live Platforms
+- [Wawa AI / 娃娃AI](https://ai.wawa.email/): No-registration multimodal AI chat with web search, image generation, OCR, coding, and voice mode.
+- [CMofWA Clear / 明鉴反诈系统](https://cheat.wawacm.com/): Encrypted anti-scam lookup across LINE, Facebook, phone numbers, QQ, WeChat, IDs, and URLs.
+- [WAWACM SRC / 应急响应中心](https://security.wawacm.com/): White-hat vulnerability response center and global threat monitor.
+- [Cloud Memo / 云亦备忘录](https://memo.wawacm.com/): Stationery-style cloud notes with built-in AI polishing and LINE /m sync.
+- [Cloud Movie / 云亦影视](https://movie.wxl.pw/): Ad-free HD streaming portal with light/dark theme switching.
+
+## Official Bots & Infrastructure
+- LINE Official Bot: `@082ofziz` — Taiwan real-time earthquake alerts, `/m` note sync to Cloud Memo, and Wawa AI image generation.
+- [AppSec Console](https://appsec.wawacm.com/): iOS plugin cloud build (deb/dylib) and UDID/key licensing.
+- [WAWACM Cloud Drive](http://wxl.pw/pan/): Fast self-hosted file cloud storage and sharing.
+- [WAWACM API](https://newapi.wawacm.com/): Unified cloud API gateway.
+- [WAWACM Toolbox](https://tool.wawacm.com/): Zero-install in-browser developer utilities.
+- [Node Monitor](https://monitor.wawacm.com/): 24/7 public uptime and latency monitoring.
+- [CN Edge Relay](https://os.wawacm.com/): Optimized mainland BGP ingress routing.
+- [IP Purity Check](https://ip.wawacm.com/): IP geo-location and risk scoring.
+- [Official Tech Blog](https://blog.wxl.pw/)
+- [About WAWACM](http://about.wawacm.com/)
+
+## Closed Beta Products (No Public Downloads Yet)
+- **WAWApet**: Tiny native Rust (~18MB RAM) desktop suite for Windows/macOS combining Wawa AI Agent, interactive desktop pets, 1s OCR screenshot translation, Cloud Memo sync, LINE alerts, RAM cleaner, and AI v6.0 stock monitoring.
+- **Shopee AI Auto-Lister (WAWA AI 控制台)**: One-tap product selection with AI-generated persona introductions and 24s short videos published to Shopee Video, Instagram, and TikTok.
+
+## Contact & Anti-Scam Notice
+- Email: wawa@wawa.email
+- Security Certificate: https://www.yava.pw/osrz.html
+- WAWACM officially never charges fees. Anyone asking for payment in our name is a scammer.
